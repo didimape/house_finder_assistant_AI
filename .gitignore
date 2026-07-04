@@ -48,3 +48,6 @@ models/
 
 # TXT
 txt/secrets
+
+# PROJECT LOG
+PROJECT_LOG.md
